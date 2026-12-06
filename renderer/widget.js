@@ -330,6 +330,10 @@
   });
 
   /* ---------- Go ---------- */
+  document.getElementById('btnPower')?.addEventListener('click', () => {
+    window.widget?.quit?.();
+  });
+
   if (api) {
     api.onState(apply);
     // The window shows once the first state is drawn. Not in an animation frame: a hidden

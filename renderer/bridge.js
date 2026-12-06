@@ -11,6 +11,7 @@
     ready: () => quiet(call('Ready')),
     act: (type, minutes) => quiet(call('Act', { type, minutes: minutes || 0 })),
     openMenu: (x, y) => quiet(call('OpenMenu', Math.round(x), Math.round(y))),
+    quit: () => quiet(call('Quit')),
     onState: (cb) => W.Events.On('widget:state', (e) => cb(e.data))
   };
 })();

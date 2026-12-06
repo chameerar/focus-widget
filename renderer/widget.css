@@ -118,3 +118,28 @@ body{
   [data-mode="done"].dim .ring{opacity:1}
   [data-mode="paused"] .main-digits,[data-mode="paused"].dim .main-digits{opacity:.55}
 }
+
+.power-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  opacity: 0.45;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  line-height: 1;
+}
+.power-btn:hover,
+.power-btn:focus-visible {
+  opacity: 1;
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

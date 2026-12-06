@@ -363,6 +363,15 @@ func (w *Widget) OpenMenu(ctx context.Context, x, y int) error {
 	return nil
 }
 
+// Quit exits the application from the widget power button.
+func (w *Widget) Quit(ctx context.Context) error {
+	if !fromWidget(ctx) {
+		return errNotWidget
+	}
+	w.a.quit()
+	return nil
+}
+
 func (a *App) createWindow(set Settings) {
 	side := Sizes[set.Size]
 	a.win = a.app.Window.NewWithOptions(application.WebviewWindowOptions{
